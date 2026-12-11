@@ -96,14 +96,14 @@ export const FEATURED_PROJECTS = [
     statusTone: 'verified',
     description:
       'My first practical programming project, created using C. This project helped me understand basic program structure, compilation, execution, documentation, and publishing source code using GitHub.',
-    technologies: ['C', 'Git', 'GitHub', 'GCC', 'Debian GNU/Linux'],
+    technologies: ['C', 'Python', 'Java', 'HTML', 'GCC', 'VS Code', 'Debian GNU/Linux', 'Git'],
     githubUrl: 'https://github.com/vtharun88/Portfolio',
-    githubLabel: 'View Activity 1 Repo',
+    githubLabel: 'View Portfolio Repo',
     secondaryUrl: 'https://github.com/vtharun88/Portfolio_building',
     secondaryLabel: 'Portfolio_building',
     details: [
-      'Contains hello.c and README.md documenting VS Code + GCC setup on Debian Linux',
-      'hello.c is also tracked in vtharun88/Portfolio_building',
+      'Contains README.md (Activity 1 Debian + VS Code + GCC/G++/GDB setup), hello.c, and compiled binary hello',
+      'Also includes multi-language environment test files: sample.html, test.java, and test.py',
       'Expected artifact hello-output.png is pending upload to the repository',
     ],
   },
@@ -290,6 +290,91 @@ export const SKILL_CATEGORIES = [
     ],
   },
 ];
+
+export const ACTIVITY_1_REPO = {
+  repoName: 'vtharun88/Portfolio',
+  repoUrl: 'https://github.com/vtharun88/Portfolio',
+  title: 'Activity 1 – C/C++ Development Environment Setup',
+  files: [
+    {
+      name: 'README.md',
+      language: 'Markdown',
+      role: 'Environment Setup Log',
+      githubFileUrl: 'https://github.com/vtharun88/Portfolio/blob/main/README.md',
+      code: `# Activity 1 – C/C++ Development Environment Setup
+
+1. Installed Visual Studio Code on my Debian Linux system.
+2. Installed the Microsoft C/C++ extension.
+3. Installed GCC, G++, and GDB using the build-essential package.
+4. Verified the compiler installation using version commands.
+5. Created a C program named hello.c.
+6. Compiled the program using GCC.
+7. Executed the program successfully and obtained the output "Hello, World!".`,
+      outputLabel: 'Checklist Summary',
+      output: 'Debian Linux + VS Code + C/C++ Extension + build-essential (GCC, G++, GDB) verified.',
+    },
+    {
+      name: 'hello.c',
+      language: 'C',
+      role: 'First C Program',
+      githubFileUrl: 'https://github.com/vtharun88/Portfolio/blob/main/hello.c',
+      code: `#include<stdio.h>
+int main(){
+    printf("Hello World!  \\n");
+    return 0;
+}`,
+      outputLabel: 'gcc hello.c -o hello && ./hello',
+      output: 'Hello World!',
+    },
+    {
+      name: 'test.py',
+      language: 'Python',
+      role: 'Python Environment Test',
+      githubFileUrl: 'https://github.com/vtharun88/Portfolio/blob/main/test.py',
+      code: `print("Hello from python !")`,
+      outputLabel: 'python3 test.py',
+      output: 'Hello from python !',
+    },
+    {
+      name: 'test.java',
+      language: 'Java',
+      role: 'Java Environment Test',
+      githubFileUrl: 'https://github.com/vtharun88/Portfolio/blob/main/test.java',
+      code: `public class Test {
+    public static void main(String[] args) {
+        System.out.println("Hello from Java");
+    }
+}`,
+      outputLabel: 'java Test',
+      output: 'Hello from Java',
+    },
+    {
+      name: 'sample.html',
+      language: 'HTML',
+      role: 'HTML Markup Test',
+      githubFileUrl: 'https://github.com/vtharun88/Portfolio/blob/main/sample.html',
+      code: `<html>
+<body>
+<h1>Hello World</h1>
+<p>Welcome to VS Code</p>
+</body>
+</html>`,
+      outputLabel: 'Rendered Preview',
+      output: 'Heading: "Hello World" — Paragraph: "Welcome to VS Code"',
+    },
+    {
+      name: 'hello',
+      language: 'ELF Binary',
+      role: 'Compiled C Executable',
+      githubFileUrl: 'https://github.com/vtharun88/Portfolio/blob/main/hello',
+      code: `// Compiled Linux ELF executable generated from hello.c via:
+// $ gcc hello.c -o hello
+// Binary executable stored in repository root (binary file omitted from text viewer).`,
+      outputLabel: './hello',
+      output: 'Hello World!',
+    },
+  ],
+};
 
 export const DISCUSSED_LEETCODE_PROBLEMS = [
   'Two Sum',

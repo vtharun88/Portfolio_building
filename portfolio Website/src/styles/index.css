@@ -1136,6 +1136,217 @@ main,
   cursor: default;
 }
 
+/* Interactive Repository Explorer (vtharun88/Portfolio) */
+.repo-explorer {
+  margin-top: 40px;
+  padding: 28px;
+  border-radius: var(--radius-lg);
+  background: var(--bg-card);
+  border: 1px solid rgba(59, 130, 246, 0.24);
+  backdrop-filter: blur(12px);
+}
+
+.repo-explorer-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.repo-explorer-kicker {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  color: var(--accent-cyan);
+  margin-bottom: 6px;
+}
+
+.repo-explorer-title-group h3 {
+  font-family: var(--font-display);
+  font-size: 1.28rem;
+  margin: 0 0 6px;
+}
+
+.repo-explorer-title-group p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 0.92rem;
+  max-width: 660px;
+}
+
+.repo-workbench {
+  display: grid;
+  grid-template-columns: 270px minmax(0, 1fr);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+  background: rgba(6, 8, 13, 0.88);
+}
+
+.repo-file-list {
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid var(--border-subtle);
+  background: rgba(11, 14, 22, 0.75);
+  padding: 10px;
+  gap: 6px;
+}
+
+.repo-file-tab {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  text-align: left;
+  padding: 10px 12px;
+  border-radius: 9px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.repo-file-tab:hover {
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--text-primary);
+}
+
+.repo-file-tab.is-active {
+  background: rgba(59, 130, 246, 0.14);
+  border-color: rgba(59, 130, 246, 0.34);
+  color: var(--text-primary);
+}
+
+.repo-file-tab svg {
+  color: var(--accent-cyan);
+  flex-shrink: 0;
+}
+
+.repo-file-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.repo-file-name {
+  font-family: var(--font-mono);
+  font-size: 0.83rem;
+  font-weight: 600;
+}
+
+.repo-file-role {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.repo-viewer {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.repo-viewer-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 16px;
+  background: rgba(255, 255, 255, 0.025);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.repo-viewer-dots {
+  display: inline-flex;
+  gap: 6px;
+}
+
+.repo-viewer-dots span {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.16);
+}
+
+.repo-viewer-path {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.repo-viewer-ext {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--accent-cyan);
+  flex-shrink: 0;
+}
+
+.repo-viewer-ext:hover {
+  text-decoration: underline;
+}
+
+.repo-code-block {
+  margin: 0;
+  padding: 20px;
+  font-family: var(--font-mono);
+  font-size: 0.84rem;
+  line-height: 1.65;
+  color: #e2e8f0;
+  overflow-x: auto;
+  flex: 1;
+}
+
+.repo-code-block code {
+  background: transparent;
+  border: 0;
+  padding: 0;
+  color: inherit;
+  font-size: inherit;
+}
+
+.repo-output-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 16px;
+  background: rgba(59, 130, 246, 0.07);
+  border-top: 1px solid var(--border-subtle);
+}
+
+.repo-output-cmd {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.repo-output-cmd svg {
+  color: var(--accent-cyan);
+}
+
+.repo-output-val {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: #67e8f9;
+}
+
 /* Additional Verified Repos Strip */
 .other-repos-block {
   margin-top: 40px;
@@ -1832,8 +2043,21 @@ main,
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .contact-grid {
+  .contact-grid,
+  .repo-workbench {
     grid-template-columns: 1fr;
+  }
+
+  .repo-file-list {
+    border-right: 0;
+    border-bottom: 1px solid var(--border-subtle);
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .repo-file-tab {
+    width: auto;
+    flex: 1 1 160px;
   }
 }
 

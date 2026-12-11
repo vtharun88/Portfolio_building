@@ -1,6 +1,7 @@
 import { Github, ArrowUpRight, FolderGit2, Info } from 'lucide-react';
 import Reveal from '../ui/Reveal';
 import TiltCard from '../ui/TiltCard';
+import PortfolioRepoExplorer from './PortfolioRepoExplorer';
 import { FEATURED_PROJECTS, OTHER_VERIFIED_REPOS } from '../../data/portfolioData';
 
 export default function ProjectsSection() {
@@ -91,7 +92,11 @@ export default function ProjectsSection() {
           ))}
         </div>
 
-        <Reveal delay={100}>
+        <Reveal delay={90}>
+          <PortfolioRepoExplorer />
+        </Reveal>
+
+        <Reveal delay={110}>
           <div className="other-repos-block">
             <div className="other-repos-header">
               <div className="other-repos-title-wrap">
