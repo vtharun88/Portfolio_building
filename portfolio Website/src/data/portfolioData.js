@@ -154,7 +154,9 @@ export const FEATURED_PROJECTS = [
       'A personal portfolio project created using AI-assisted development and prompt engineering to present my academic background, technical projects, GitHub contributions, and development journey.',
     technologies: ['React', 'Vite', 'Three.js', 'HTML5', 'CSS3', 'JavaScript'],
     githubUrl: 'https://github.com/vtharun88/Portfolio_building',
-    githubLabel: 'Portfolio Repository',
+    githubLabel: 'Portfolio_building',
+    secondaryUrl: 'https://github.com/vtharun88/my_Portfolio',
+    secondaryLabel: 'my_Portfolio',
     details: [
       'Custom Three.js WebGL interactive digital core, layered particle depth, and 3D perspective card tilt',
       'Built with strict factual integrity—displaying verified GitHub data and honest placeholders',
